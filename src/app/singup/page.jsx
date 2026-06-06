@@ -34,7 +34,6 @@ const SignUpPage = () => {
     const formData = new FormData(e.currentTarget);
     const data = Object.fromEntries(formData.entries());
 
-    // Better-Auth সাইন-আপ কল
     const { error } = await authClient.signUp.email({
       email: data.email,
       password: data.password,
